@@ -11,3 +11,5 @@ Vichan works under FreeBSD as well as Linux (GNU or libmusl). The following PHP 
 * pdo
 * pdo_mysql
 * session
+
+You also must set `$config['bsd_md5'] = true;` and `$config['gnu_md5'] = false;`.
