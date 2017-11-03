@@ -1,0 +1,13 @@
+Vichan works under FreeBSD as well as Linux (GNU or libmusl). The following PHP extensions (are required by the default installation (tested with PHP 7.1):
+
+* bcmath
+* ctype
+* gd
+* hash
+* iconv
+* json
+* mbstring
+* mcrypt
+* pdo
+* pdo_mysql
+* session
