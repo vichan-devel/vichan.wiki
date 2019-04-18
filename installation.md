@@ -1,7 +1,7 @@
 Installing Tinyboard
 ====================
 
-Installation for Tinyboard is simple. You used to have to import the database tables and [create a config file](config.md) yourself, but now Tinyboard does it all for you.
+Installation for Tinyboard is simple. You used to have to import the database tables and [create a config file](config) yourself, but now Tinyboard does it all for you.
 
 Requirements
 ------------

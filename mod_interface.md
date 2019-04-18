@@ -7,5 +7,5 @@ Unlike some other imageboard engines, you do not need to have Javascript enabled
 
 See also
 --------
-* [Capcodes](capcodes.md)
-* [Bans](bans.md)
+* [Capcodes](capcodes)
+* [Bans](bans)

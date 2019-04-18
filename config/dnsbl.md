@@ -9,7 +9,7 @@ tor.dnsbl.sectoor.de
 ```
 This prevents Tor exit nodes from making posts and is recommended as a large majority of abuse comes from Tor because of the strong anonymity associated with it.
 
-You can add more blacklists by [putting them in your configuration](../config.md). You should refer to the blacklist’s documentation to figure out which responses you wish to block.
+You can add more blacklists by [putting them in your configuration](../config). You should refer to the blacklist’s documentation to figure out which responses you wish to block.
 ```php
 // Block "127.0.0.2" responses from this blacklist.
 $config['dnsbl'][] = array('bl.spamcannibal.org', 2);

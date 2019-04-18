@@ -18,5 +18,5 @@ $config['ban_cidr'] = true;
 ```
 See also
 --------
-* [Configuration basics](config.md)
-* [Mod interface](mod_interface.md)
+* [Configuration basics](config)
+* [Mod interface](mod_interface)

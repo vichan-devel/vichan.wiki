@@ -7,28 +7,28 @@ While it is probable that most of this documentation will work for you, parts of
 
 Getting started
 ---------------
-* [Why Tinyboard?](why_tinyboard.md)
-* [Installing Tinyboard](installation.md)
-* [Configuration Basics](config.md)
-* [Introduction to the moderator interface](mod_interface.md)
+* [Why Tinyboard?](why_tinyboard)
+* [Installing Tinyboard](installation)
+* [Configuration Basics](config)
+* [Introduction to the moderator interface](mod_interface)
 
 Configuration
 -------------
-* [Cache](config/cache.md)
-* [DNS Blacklists (DNSBL)](config/dnsbl.md)
-* [Flood filters](config/flood_filters.md)
-* [Word filters](config/word_filters.md)
-* [reCAPTCHA](config/recaptcha.md)
-* [Boardlinks](config/boardlinks.md)
-* [Events](events.md)
-* [Markup syntax](config/markup.md)
+* [Cache](config/cache)
+* [DNS Blacklists (DNSBL)](config/dnsbl)
+* [Flood filters](config/flood_filters)
+* [Word filters](config/word_filters)
+* [reCAPTCHA](config/recaptcha)
+* [Boardlinks](config/boardlinks)
+* [Events](events)
+* [Markup syntax](config/markup)
 
 Troubleshooting
 ---------------
-* [“Your request looks automated” error](your_request_looks_automated.md)
+* [“Your request looks automated” error](your_request_looks_automated)
 
 See also
 --------
-* [Using Git](git.md)
-* [Upgrading Tinyboard](upgrading.md)
-* [Special:AllPages](special_allpages.md)
+* [Using Git](git)
+* [Upgrading Tinyboard](upgrading)
+* [Special:AllPages](special_allpages)

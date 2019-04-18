@@ -36,7 +36,7 @@ Custom | Format
 ------ | ------
 custom | Function
 
-Similar to [events](../events.md) but the function must return true if the condition was met.
+Similar to [events](../events) but the function must return true if the condition was met.
 ```php
 $config['flood_filters'][] = array(
 	'condition' => array(
@@ -105,4 +105,4 @@ $config['flood_filters'][] = array(
 
 See also
 --------
-* [Events](../events.md)
+* [Events](../events)
