@@ -31,4 +31,5 @@ See also
 --------
 * [Using Git](git)
 * [Upgrading Tinyboard](upgrading)
+* [FreeBSD installation tips (updated 2018)](FreeBSD)
 * [Special:AllPages](special_allpages)
