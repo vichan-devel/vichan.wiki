@@ -14,14 +14,14 @@ Getting started
 
 Configuration
 -------------
-* [Cache](config/cache)
-* [DNS Blacklists (DNSBL)](config/dnsbl)
-* [Flood filters](config/flood_filters)
-* [Word filters](config/word_filters)
-* [reCAPTCHA](config/recaptcha)
-* [Boardlinks](config/boardlinks)
+* [Cache](cache)
+* [DNS Blacklists (DNSBL)](dnsbl)
+* [Flood filters](flood_filters)
+* [Word filters](word_filters)
+* [reCAPTCHA](recaptcha)
+* [Boardlinks](boardlinks)
 * [Events](events)
-* [Markup syntax](config/markup)
+* [Markup syntax](markup)
 
 Troubleshooting
 ---------------

@@ -5,14 +5,14 @@ Why Tinyboard?
 Tinyboard was written from scratch, meaning it’s not based on any of the ancient and defective projects such as Futaba and Kusaba.
 
 ### Performance
-Tinyboard is built for speed and has proven to be incredibly fast compared to alternatives. You can make it even faster by [enabling cache](config/cache).
+Tinyboard is built for speed and has proven to be incredibly fast compared to alternatives. You can make it even faster by [enabling cache](cache).
 
 ### Configurability
 Tinyboard is almost entirely customizable. You can [create advanced configuration files](config) for the entire imageboard, or for specific boards.
 
 #### Cool config sutff
-* [Custom flood filters](config/flood_filters)
-* [Markup syntax](config/markup)
+* [Custom flood filters](flood_filters)
+* [Markup syntax](markup)
 * [Events](events)
 
 ### Security
@@ -30,7 +30,7 @@ Tinyboard can track post citations (“>>1234” links) so that when posts are d
 Tinyboard has full support for IPv6 clients.
 
 ### DNS Blacklists
-Tinyboard makes blocking open proxies and other malicious clients easy with [DNS Blacklists (DNSBL)](config/dnsbl).
+Tinyboard makes blocking open proxies and other malicious clients easy with [DNS Blacklists (DNSBL)](dnsbl).
 
 ### Anti-spam measures
 Tinyboard uses [unique and harder-to-defeat anti-spam measures](your_request_looks_automated) that keeps all generic bots out and gives attackers a hard time.

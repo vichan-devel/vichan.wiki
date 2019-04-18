@@ -30,5 +30,5 @@ The comments in [`inc/config.php`](../inc/config.php) are probably the greatest 
 See also
 --------
 * [“Events”](events)
-* [Custom flood filters](config/flood_filters)
+* [Custom flood filters](flood_filters)
 * [Cache](config)

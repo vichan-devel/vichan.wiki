@@ -68,4 +68,4 @@ Event                 | Called                                             | Par
 
 See also
 --------
-* [Custom flood filters](config/flood_filters)
+* [Custom flood filters](flood_filters)
