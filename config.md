@@ -31,4 +31,4 @@ See also
 --------
 * [“Events”](events)
 * [Custom flood filters](flood_filters)
-* [Cache](config)
+* [Cache](cache)
