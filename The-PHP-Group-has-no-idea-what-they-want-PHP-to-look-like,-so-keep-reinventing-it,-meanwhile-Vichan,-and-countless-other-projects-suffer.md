@@ -1,3 +1,6 @@
+Video below:
+[![PHP Group ruined PHP](https://img.youtube.com/vi/9crnlHLVdno/0.jpg)](https://www.youtube.com/watch?v=9crnlHLVdno)
+
 I have maintained Vichan alone since 2017, which is a large, old PHP project.
 
 As a collective, the Vichan community rejects in the strongest terms the PHP project's abandonment of the PHP 5 language specification. I likewise reject it. Their wonton disregard for the compatibility of projects written to this specification is destructive to our community and the community in general. Their Chinese water torture-esque method of specification development is in all regards an affront to good morals and decency; they know not what damage they have done.
