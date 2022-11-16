@@ -36,3 +36,5 @@ mysql > FLUSH PRIVILEGES;
 make sure to create a dir for cache and chmod 777 for vichan
  
 head to /install.php make sure to create a dir for cache and chmod 777
+
+make sure to edit your apache2 config and point it to /var/www/html/vichan/ to be the root dir.
