@@ -21,9 +21,9 @@ sudo apt-get install composer
   
 composer install
  
-sudo apt install mysql-server
+sudo apt install mariadb-server
  
-sudo mysql_secure_installation
+sudo mariadb-secure-installation
  
 you can press Y and then ENTER
  
