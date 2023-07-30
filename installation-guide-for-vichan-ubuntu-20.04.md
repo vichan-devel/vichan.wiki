@@ -27,10 +27,10 @@ sudo mariadb-secure-installation
  
 you can press Y and then ENTER
  
-mysql > CREATE USER 'lol'@'localhost' IDENTIFIED BY 'password';
-mysql > CREATE DATABASE vichan;
-mysql > GRANT ALL PRIVILEGES ON vichan . * TO 'lol'@'localhost';
-mysql > FLUSH PRIVILEGES;
+mariadb > CREATE USER 'lol'@'localhost' IDENTIFIED BY 'password';
+mariadb > CREATE DATABASE vichan;
+mariadb > GRANT ALL PRIVILEGES ON vichan . * TO 'lol'@'localhost';
+mariadb > FLUSH PRIVILEGES;
 ```
  
 make sure to create a dir for cache and chmod 777 for vichan
